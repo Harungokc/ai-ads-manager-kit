@@ -14,7 +14,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "=https://googleads.googleapis.com/v18/customers/{{ $env.GOOGLE_ADS_CUSTOMER_ID }}/googleAds:searchStream",
+        "url": "=https://googleads.googleapis.com/v26/customers/{{ $env.GOOGLE_ADS_CUSTOMER_ID }}/googleAds:searchStream",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -33,7 +33,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [480, 320],
-      "notes": "Google Ads API v18 (GAQL). OAuth access_token gerekir; developer-token onaylı olmalı. Self-host kurulumu için docs/PLATFORM-API.md."
+      "notes": "Google Ads API v26 (GAQL). OAuth access_token gerekir; developer-token onaylı olmalı. Self-host kurulumu için docs/PLATFORM-API.md."
     },
     {
       "parameters": {
