@@ -116,7 +116,7 @@ Audience Signals:
 ### Google Ads API Conversion Tracking
 ```python
 from google.ads.googleads import Client
-from google.ads.googleads.v18.services import ConversionActionService
+from google.ads.googleads.v26.services import ConversionActionService
 
 client = Client(login_customer_id="XXX-XXX-XXXX")
 conversion_service = client.get_service("ConversionActionService")

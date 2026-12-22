@@ -32,7 +32,7 @@ POST /act_{ad_account_id}/ads
 
 ### Endpoint
 - OAuth2: `https://oauth2.googleapis.com/token`
-- API: `https://googleads.googleapis.com/v18`
+- API: `https://googleads.googleapis.com/v26`
 
 ### Temel İşlemler
 ```python
